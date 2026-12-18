@@ -1,6 +1,6 @@
 {
   "name": "@stackline/unified-diff",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Filter unified diagnostics to changed Git lines while preserving the unified-diff plugin API",
   "license": "MIT",
   "keywords": [
